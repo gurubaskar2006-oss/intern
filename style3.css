@@ -1,0 +1,117 @@
+nav{
+    background-color: dimgray;
+    color: white;
+    padding: 40px;
+    
+}
+h1,ul,li{
+    display: inline-block;
+
+}
+ul{
+    margin-left: 60%;
+}
+li{
+    cursor: pointer;
+}
+li:hover{
+    color:black;
+}
+img{
+    height: 200px;
+    width: 170px;
+}
+.smartphone1{
+    display: inline-block;
+    text-align: center;
+    margin-left: 230px;
+    margin-top: 50px;
+    border-width: 3px;
+    border-style: solid;
+    border-color: black;
+    padding: 15px;
+}
+.smartphone2{
+    display: inline-block;
+    text-align: center;
+    margin-left: 230px;
+    margin-top: 50px;
+    border-width: 3px;
+    border-style: solid;
+    border-color: black;
+    padding: 15px;
+}
+.smartphone3{
+    display: inline-block;
+    text-align: center;
+    margin-left: 230px;
+    margin-top: 50px;
+    border-width: 3px;
+    border-style: solid;
+    border-color: black;
+    padding: 15px;
+}
+h2{
+    text-align: center;
+    margin-top: 20px;
+}
+p:hover{
+    color: lightblue;
+    font-weight: bold;
+    font-size: 20px;
+    cursor: pointer;
+}
+.earphone1{
+    display: inline-block;
+    text-align: center;
+    margin-left: 230px;
+    margin-top: 50px;
+    border-width: 3px;
+    border-style: solid;
+    border-color: black;
+    padding: 15px;
+}
+.earphone2{
+    display: inline-block;
+    text-align: center;
+    margin-left: 230px;
+    margin-top: 50px;
+    border-width: 3px;
+    border-style: solid;
+    border-color: black;
+    padding: 15px;
+}
+.earphone3{
+    display: inline-block;
+    text-align: center;
+    margin-left: 230px;
+    margin-top: 50px;
+    border-width: 3px;
+    border-style: solid;
+    border-color: black;
+    padding: 15px;
+}
+.about{
+    text-align: center;
+    margin-top: 50px;
+}
+.abouthub:hover{
+    color: lightblue;
+    font-size: 15px;
+    color: brown;
+    font-weight: bold;
+
+}
+.about{
+    border-width: 3px;
+    border-style: solid;
+    border-color: black;
+}
+body{
+    background-image: url("C:\\Users\\guruprasad\\OneDrive\\Pictures\\storeback.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+a{
+    text-decoration: none;
+}
